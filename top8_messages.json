@@ -1,4 +1,50 @@
 {
+  "https://riftwatch.gg/tournaments/gen-g-los-angeles-showdown-2026-11-21/": {
+    "message_id": "1574708759853539349",
+    "rankings": {
+      "1": {
+        "legend": "Kennen, Heart of the Tempest",
+        "player": "ASC Evansrhim",
+        "url": "https://riftwatch.gg/decks/los-angeles-showdown-november-1/"
+      },
+      "2": {
+        "legend": "Riven, The Exile",
+        "player": "TM2",
+        "url": null
+      },
+      "3": {
+        "legend": "Kennen, Heart of the Tempest",
+        "player": "NBC Eric",
+        "url": null
+      },
+      "4": {
+        "legend": "Riven, The Exile",
+        "player": "Mishka",
+        "url": null
+      },
+      "5": {
+        "legend": "Kennen, Heart of the Tempest",
+        "player": "phi",
+        "url": "https://riftwatch.gg/decks/los-angeles-showdown-november-5/"
+      },
+      "6": {
+        "legend": "Vi, Piltover Enforcer",
+        "player": "Violetexe",
+        "url": "https://riftwatch.gg/decks/los-angeles-showdown-november-6/"
+      },
+      "7": {
+        "legend": "Riven, The Exile",
+        "player": "Duo Fish",
+        "url": null
+      },
+      "8": {
+        "legend": "Riven, The Exile",
+        "player": "Cardinality",
+        "url": null
+      }
+    },
+    "title": "Gen.G Los Angeles Showdown"
+  },
   "https://riftwatch.gg/tournaments/melbourne-showdown-2026-10-24/": {
     "message_id": "1565335496891302051",
     "rankings": {
