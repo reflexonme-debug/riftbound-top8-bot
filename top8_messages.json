@@ -45,6 +45,52 @@
     },
     "title": "Gen.G Los Angeles Showdown"
   },
+  "https://riftwatch.gg/tournaments/manila-showdown-2026-11-28/": {
+    "message_id": "1576637281165385862",
+    "rankings": {
+      "1": {
+        "legend": "Evelynn, Agony's Embrace",
+        "player": "Andre Ryan See",
+        "url": "https://riftwatch.gg/decks/manila-showdown-2026-11-28-1/"
+      },
+      "2": {
+        "legend": "Evelynn, Agony's Embrace",
+        "player": "Elijah San Juan",
+        "url": "https://riftwatch.gg/decks/manila-showdown-2026-11-28-2/"
+      },
+      "3": {
+        "legend": "Kennen, Heart of the Tempest",
+        "player": "Lorenzo Dyogi",
+        "url": "https://riftwatch.gg/decks/manila-showdown-2026-11-28-3/"
+      },
+      "4": {
+        "legend": "Riven, The Exile",
+        "player": "Rey Andrian Perez",
+        "url": "https://riftwatch.gg/decks/manila-showdown-2026-11-28-4/"
+      },
+      "5": {
+        "legend": "Vex, Gloomist",
+        "player": "Arcturus Gabriel Mendenilla",
+        "url": "https://riftwatch.gg/decks/manila-showdown-2026-11-28-5/"
+      },
+      "6": {
+        "legend": "Akali, Rogue Assassin",
+        "player": "lovestorm",
+        "url": "https://riftwatch.gg/decks/manila-showdown-2026-11-28-6/"
+      },
+      "7": {
+        "legend": "Vex, Gloomist",
+        "player": "Jude Kevin Chu",
+        "url": "https://riftwatch.gg/decks/manila-showdown-2026-11-28-7/"
+      },
+      "8": {
+        "legend": "Nasus, Curator of the Sands",
+        "player": "Simon Juleovenz Garnace",
+        "url": "https://riftwatch.gg/decks/manila-showdown-2026-11-28-8/"
+      }
+    },
+    "title": "Manila Showdown"
+  },
   "https://riftwatch.gg/tournaments/melbourne-showdown-2026-10-24/": {
     "message_id": "1565335496891302051",
     "rankings": {
