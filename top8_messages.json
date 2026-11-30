@@ -1,4 +1,50 @@
 {
+  "https://riftwatch.gg/tournaments/budapest-showdown-2026-11-28/": {
+    "message_id": "1577060126022443070",
+    "rankings": {
+      "1": {
+        "legend": "Ornn, Fire Below the Mountain",
+        "player": "PoW Kapi",
+        "url": "https://riftwatch.gg/decks/budapest-showdown-2026-11-28-1/"
+      },
+      "2": {
+        "legend": "Irelia, Blade Dancer",
+        "player": "HXN Tats",
+        "url": "https://riftwatch.gg/decks/budapest-showdown-2026-11-28-2/"
+      },
+      "3": {
+        "legend": "Master Yi, Wuju Bladesman",
+        "player": "Viktor",
+        "url": "https://riftwatch.gg/decks/budapest-showdown-2026-11-28-3/"
+      },
+      "4": {
+        "legend": "Irelia, Blade Dancer",
+        "player": "Gillian Thomas",
+        "url": "https://riftwatch.gg/decks/budapest-showdown-2026-11-28-4/"
+      },
+      "5": {
+        "legend": "Lillia, Bashful Bloom",
+        "player": "Redik",
+        "url": "https://riftwatch.gg/decks/budapest-showdown-2026-11-28-5/"
+      },
+      "6": {
+        "legend": "Nasus, Curator of the Sands",
+        "player": "wojtek",
+        "url": "https://riftwatch.gg/decks/budapest-showdown-2026-11-28-6/"
+      },
+      "7": {
+        "legend": "Irelia, Blade Dancer",
+        "player": "HXN TEMPETEDELANEIGE",
+        "url": "https://riftwatch.gg/decks/budapest-showdown-2026-11-28-7/"
+      },
+      "8": {
+        "legend": "Kai'Sa, Daughter of the Void",
+        "player": "CC Jey",
+        "url": "https://riftwatch.gg/decks/budapest-showdown-2026-11-28-8/"
+      }
+    },
+    "title": "Budapest Showdown"
+  },
   "https://riftwatch.gg/tournaments/gen-g-los-angeles-showdown-2026-11-21/": {
     "message_id": "1574708759853539349",
     "rankings": {
